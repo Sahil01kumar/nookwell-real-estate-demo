@@ -209,6 +209,29 @@ textarea {
   align-items: center;
   gap: 16px;
 }
+.design-credit {
+  max-width: 245px;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+.design-credit strong {
+  display: block;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+.footer-credit {
+  font-size: 15px;
+}
+.footer-credit a {
+  color: var(--ink);
+}
+.footer-credit a:hover {
+  color: var(--violet);
+}
 .button {
   display: inline-flex;
   align-items: center;
@@ -1400,6 +1423,13 @@ textarea {
   }
   .primary-nav {
     display: none;
+  }
+  .design-credit {
+    max-width: 175px;
+    font-size: 12px;
+  }
+  .design-credit strong {
+    font-size: 14px;
   }
   .menu-toggle:not([hidden]) {
     display: block;
